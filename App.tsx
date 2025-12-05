@@ -327,7 +327,7 @@ const App: React.FC = () => {
       {/* Footer */}
       <footer className="mt-20 border-t border-zinc-800 pt-8 flex items-center justify-between text-zinc-600 text-sm">
         <p>© {new Date().getFullYear()} SilentStream AI. Client-side processing.</p>
-        <a href="#" className="hover:text-zinc-400 transition-colors flex items-center gap-1">
+        <a href="https://github.com/maxrpt/SilentStream" className="hover:text-zinc-400 transition-colors flex items-center gap-1">
           <Github size={14} />
           <span>Source</span>
         </a>
